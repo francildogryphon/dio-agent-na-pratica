@@ -84,7 +84,73 @@ _Cole o print do DIO Agent se apresentando._
 
 ### Estudar
 
-_Cole o print da explicação._
+# Plano de Estudos — Formação IA Aplicada a Negócios
+
+## Objetivo
+Concluir a Formação em até 1 semana.
+
+## Perfil
+- Nível: iniciante
+- Tempo: 1h por dia, de segunda a sexta (5h/semana)
+- Formação: Inteligência Artificial Aplicada a Negócios
+- Carga total: 8h | Nível: Básico | Acesso: PRO
+
+## Módulos da trilha
+1. Do Problema à Ideia Validada
+2. Construindo o Produto com Lovable
+3. Automatizando e Entregando o Produto
+
+**Projetos:** MeuNegócio.AI (Lovable) · Do App à Operação (n8n)
+
+## A conta
+São 8h de conteúdo e 5h disponíveis nos dias úteis.
+- Para fechar em 7 dias: +3h no fim de semana (Plano A)
+- Só dias úteis: 8 dias úteis (~2 semanas) (Plano B)
+
+---
+
+## Plano A — 7 dias (recomendado se o fim de semana estiver livre)
+
+| Dia | Foco | Tempo |
+|-----|------|-------|
+| Seg | Módulo 1 — curso *Do Prompt ao Produto de Negócio* (parte 1) | 1h |
+| Ter | Módulo 1 — curso (parte 2) | 1h |
+| Qua | Módulo 1 — curso (parte 3) + questionário | 1h |
+| Qui | Módulo 2 — Lovable (parte 1) | 1h |
+| Sex | Módulo 2 — Lovable (parte 2) | 1h |
+| Sáb | Desafio de Projeto: MeuNegócio.AI | 2h |
+| Dom | Módulo 3 — Automação (n8n) | 1h |
+
+> O Projeto 2 (n8n) fica para o início da semana seguinte.
+
+## Plano B — só dias úteis (8 dias úteis)
+
+| Dia | Foco | Tempo |
+|-----|------|-------|
+| Seg | Módulo 1 — curso (parte 1) | 1h |
+| Ter | Módulo 1 — curso (parte 2) | 1h |
+| Qua | Módulo 1 — curso (parte 3) + questionário | 1h |
+| Qui | Módulo 2 — Lovable (parte 1) | 1h |
+| Sex | Módulo 2 — Lovable (parte 2) | 1h |
+| Seg (sem. 2) | Módulo 3 — n8n (parte 1) | 1h |
+| Ter (sem. 2) | Módulo 3 — n8n (parte 2) | 1h |
+| Qua (sem. 2) | Projeto 1 — MeuNegócio.AI | 1h |
+| Qui (sem. 2) | Projeto 2 — Do App à Operação | 1h |
+
+---
+
+## Marcos de progresso
+
+- [ ] **Qua:** módulo 1 concluído + questionário respondido
+- [ ] **Sex:** produto no Lovable funcionando
+- [ ] **Sáb:** primeiro projeto publicado no GitHub
+- [ ] **Dom:** automação no n8n rodando
+
+## Alertas
+
+1. **Acesso PRO:** a Formação é paga (R$ 59,90/mês no plano anual, com 7 dias de garantia). Confirme o acesso antes de começar.
+2. **Meta de Estudo:** registre os dias e o tempo na ferramenta da DIO para receber lembretes e acompanhar o progresso.
+3. **Constância:** 1h por dia vale mais que 5h de uma vez.
 
 ### Praticar
 
