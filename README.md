@@ -78,38 +78,47 @@ Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada p
 
 ### Configure
 
-_Cole o print do DIO Agent se apresentando._
 <img width="740" height="507" alt="image" src="https://github.com/user-attachments/assets/5fdfc2c5-1029-4267-b4dc-f20e352e16c5" />
 
 
 ### Estudar
 
-# Plano de Estudos — Formação IA Aplicada a Negócios
+<img width="594" height="500" alt="image" src="https://github.com/user-attachments/assets/fd7f2148-6531-43fd-9af4-2efeebf82590" />
 
-## Objetivo
+
+### Praticar
+
+<img width="511" height="473" alt="image" src="https://github.com/user-attachments/assets/50a9cc9c-bf1a-4f23-aef8-507a9e4726ef" />
+
+
+### Planejar
+
+### Plano de Estudos — Formação IA Aplicada a Negócios
+
+#### Objetivo
 Concluir a Formação em até 1 semana.
 
-## Perfil
+#### Perfil
 - Nível: iniciante
 - Tempo: 1h por dia, de segunda a sexta (5h/semana)
 - Formação: Inteligência Artificial Aplicada a Negócios
 - Carga total: 8h | Nível: Básico | Acesso: PRO
 
-## Módulos da trilha
+#### Módulos da trilha
 1. Do Problema à Ideia Validada
 2. Construindo o Produto com Lovable
 3. Automatizando e Entregando o Produto
 
 **Projetos:** MeuNegócio.AI (Lovable) · Do App à Operação (n8n)
 
-## A conta
+#### A conta
 São 8h de conteúdo e 5h disponíveis nos dias úteis.
 - Para fechar em 7 dias: +3h no fim de semana (Plano A)
 - Só dias úteis: 8 dias úteis (~2 semanas) (Plano B)
 
 ---
 
-## Plano A — 7 dias (recomendado se o fim de semana estiver livre)
+#### Plano A — 7 dias (recomendado se o fim de semana estiver livre)
 
 | Dia | Foco | Tempo |
 |-----|------|-------|
@@ -123,7 +132,7 @@ São 8h de conteúdo e 5h disponíveis nos dias úteis.
 
 > O Projeto 2 (n8n) fica para o início da semana seguinte.
 
-## Plano B — só dias úteis (8 dias úteis)
+#### Plano B — só dias úteis (8 dias úteis)
 
 | Dia | Foco | Tempo |
 |-----|------|-------|
@@ -139,26 +148,13 @@ São 8h de conteúdo e 5h disponíveis nos dias úteis.
 
 ---
 
-## Marcos de progresso
+#### Marcos de progresso
 
 - [ ] **Qua:** módulo 1 concluído + questionário respondido
 - [ ] **Sex:** produto no Lovable funcionando
 - [ ] **Sáb:** primeiro projeto publicado no GitHub
 - [ ] **Dom:** automação no n8n rodando
 
-## Alertas
-
-1. **Acesso PRO:** a Formação é paga (R$ 59,90/mês no plano anual, com 7 dias de garantia). Confirme o acesso antes de começar.
-2. **Meta de Estudo:** registre os dias e o tempo na ferramenta da DIO para receber lembretes e acompanhar o progresso.
-3. **Constância:** 1h por dia vale mais que 5h de uma vez.
-
-### Praticar
-
-_Cole o print da dica que destravou você._
-
-### Planejar
-
-_Cole o print do seu plano de estudos._
 
 ### Como foi para você
 
